@@ -1,0 +1,8 @@
+clean APPROVE P(repaid)=0.997 confidence=0.883
+conflict REFER_TO_HUMAN P(repaid)=0.995 confidence=0.594
+policy DECLINE P(repaid)=0.997 confidence=0.777
+stale REFER_TO_HUMAN P(repaid)=0.997 confidence=0.468
+broker REFER_TO_HUMAN P(repaid)=0.764 confidence=0.369
+Attribution: SOURCE_ERROR
+Audit: {'valid': True, 'length': 5, 'head': '7c4cbadf3711eb1bd82f2a5202eef15849810daea84ad0c1b207f49e03ea9a30'}
+Tamper demo: {'original': {'valid': True, 'length': 5, 'head': '7c4cbadf3711eb1bd82f2a5202eef15849810daea84ad0c1b207f49e03ea9a30'}, 'tampered_copy': {'valid': False, 'broken_at': 0, 'decision_id': '023dae23996f4516b655233a4ae0fb22', 'reason': 'Hash or predecessor mismatch'}, 'live_database_unchanged': True}

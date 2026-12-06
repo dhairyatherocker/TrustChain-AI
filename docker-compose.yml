@@ -1,0 +1,7 @@
+services:
+  trustchain:
+    build: .
+    ports: ['127.0.0.1:8000:8000']
+    volumes: ['trustchain-data:/data']
+volumes:
+  trustchain-data:

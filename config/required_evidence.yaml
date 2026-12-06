@@ -1,0 +1,6 @@
+identity: {field: kyc_id_valid, weight: 0.15}
+income: {field: income, weight: 0.20}
+employment_verification: {source: employer, field: tenure_months, weight: 0.10}
+credit: {field: credit_score, weight: 0.20}
+bank: {source: bank_statements, field: overdrafts, weight: 0.15}
+debt: {field: monthly_debt, weight: 0.10}

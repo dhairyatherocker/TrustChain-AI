@@ -1,0 +1,4 @@
+- {id: P-01, field: credit_score, op: '>=', value: 600, severity: HARD, rationale: Minimum demo bureau score}
+- {id: P-02, field: debt_to_income, op: '<=', value: 0.40, severity: HARD, rationale: Demo affordability limit}
+- {id: P-03, field: kyc_id_valid, op: '==', value: true, severity: HARD, rationale: Demo identity check}
+- {id: P-04, field: loan_amount_to_income, op: '<=', value: 4.0, severity: SOFT, rationale: Conservative exposure}

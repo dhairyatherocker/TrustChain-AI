@@ -1,0 +1,1135 @@
+{
+  "validation_auc": 0.8919027236730309,
+  "round_metrics": [
+    {
+      "round": 0,
+      "source_trust": {
+        "bank_statements": 0.8800000000000001,
+        "broker_docs": 0.6,
+        "credit_bureau": 0.9200000000000002,
+        "employer": 0.8,
+        "kyc": 0.95,
+        "self_declared": 0.55
+      },
+      "trustchain": {
+        "n": 200,
+        "accuracy": 0.697841726618705,
+        "coverage": 0.695,
+        "brier": 0.1946875918885673,
+        "ece": 0.12091842712310376,
+        "high_confidence_error_rate": 0.058823529411764705,
+        "high_confidence_n": 17,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 29,
+            "mean_probability": 0.053305141106828435,
+            "observed_rate": 0.06896551724137931
+          },
+          {
+            "bin": 1,
+            "count": 16,
+            "mean_probability": 0.13832973810755547,
+            "observed_rate": 0.125
+          },
+          {
+            "bin": 2,
+            "count": 17,
+            "mean_probability": 0.23762805006998644,
+            "observed_rate": 0.4117647058823529
+          },
+          {
+            "bin": 3,
+            "count": 13,
+            "mean_probability": 0.3511153288402975,
+            "observed_rate": 0.23076923076923078
+          },
+          {
+            "bin": 4,
+            "count": 15,
+            "mean_probability": 0.4431466169964065,
+            "observed_rate": 0.4666666666666667
+          },
+          {
+            "bin": 5,
+            "count": 9,
+            "mean_probability": 0.5308267993239593,
+            "observed_rate": 0.3333333333333333
+          },
+          {
+            "bin": 6,
+            "count": 15,
+            "mean_probability": 0.6361788112320447,
+            "observed_rate": 0.7333333333333333
+          },
+          {
+            "bin": 7,
+            "count": 12,
+            "mean_probability": 0.7480800355078019,
+            "observed_rate": 0.8333333333333334
+          },
+          {
+            "bin": 8,
+            "count": 15,
+            "mean_probability": 0.8570752654837188,
+            "observed_rate": 0.7333333333333333
+          },
+          {
+            "bin": 9,
+            "count": 59,
+            "mean_probability": 0.9580458975697079,
+            "observed_rate": 0.7457627118644068
+          }
+        ]
+      },
+      "baseline": {
+        "n": 200,
+        "accuracy": 0.755,
+        "coverage": 1.0,
+        "brier": 0.19768912532979216,
+        "ece": 0.1314030909206661,
+        "high_confidence_error_rate": 0.21138211382113822,
+        "high_confidence_n": 123,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 21,
+            "mean_probability": 0.057166031481960464,
+            "observed_rate": 0.047619047619047616
+          },
+          {
+            "bin": 1,
+            "count": 17,
+            "mean_probability": 0.14250697955689934,
+            "observed_rate": 0.058823529411764705
+          },
+          {
+            "bin": 2,
+            "count": 14,
+            "mean_probability": 0.23562515345788287,
+            "observed_rate": 0.2857142857142857
+          },
+          {
+            "bin": 3,
+            "count": 13,
+            "mean_probability": 0.3442010448758999,
+            "observed_rate": 0.23076923076923078
+          },
+          {
+            "bin": 4,
+            "count": 14,
+            "mean_probability": 0.4486472719653964,
+            "observed_rate": 0.35714285714285715
+          },
+          {
+            "bin": 5,
+            "count": 8,
+            "mean_probability": 0.5422757141010821,
+            "observed_rate": 0.5
+          },
+          {
+            "bin": 6,
+            "count": 13,
+            "mean_probability": 0.6417910712110858,
+            "observed_rate": 0.6153846153846154
+          },
+          {
+            "bin": 7,
+            "count": 15,
+            "mean_probability": 0.7559604918651687,
+            "observed_rate": 0.8666666666666667
+          },
+          {
+            "bin": 8,
+            "count": 19,
+            "mean_probability": 0.8619389564707296,
+            "observed_rate": 0.631578947368421
+          },
+          {
+            "bin": 9,
+            "count": 66,
+            "mean_probability": 0.9618434423414207,
+            "observed_rate": 0.7424242424242424
+          }
+        ]
+      },
+      "injected_income_conflict_recall": 1.0,
+      "injected_income_conflict_precision": 1.0,
+      "missing_employment_recall": 1.0
+    },
+    {
+      "round": 1,
+      "source_trust": {
+        "bank_statements": 0.980334448160535,
+        "broker_docs": 0.34561403508771926,
+        "credit_bureau": 0.9868896321070234,
+        "employer": 0.9420118343195267,
+        "kyc": 0.9918060200668896,
+        "self_declared": 0.8175585284280937
+      },
+      "trustchain": {
+        "n": 200,
+        "accuracy": 0.6962962962962963,
+        "coverage": 0.675,
+        "brier": 0.17223744893846138,
+        "ece": 0.1172630182276772,
+        "high_confidence_error_rate": 0.0,
+        "high_confidence_n": 13,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 16,
+            "mean_probability": 0.08280779834429994,
+            "observed_rate": 0.0
+          },
+          {
+            "bin": 1,
+            "count": 32,
+            "mean_probability": 0.1535518687871784,
+            "observed_rate": 0.15625
+          },
+          {
+            "bin": 2,
+            "count": 32,
+            "mean_probability": 0.247594989726788,
+            "observed_rate": 0.28125
+          },
+          {
+            "bin": 3,
+            "count": 29,
+            "mean_probability": 0.3471724709020022,
+            "observed_rate": 0.3793103448275862
+          },
+          {
+            "bin": 4,
+            "count": 25,
+            "mean_probability": 0.44792337207617094,
+            "observed_rate": 0.72
+          },
+          {
+            "bin": 5,
+            "count": 14,
+            "mean_probability": 0.5520470163085311,
+            "observed_rate": 0.8571428571428571
+          },
+          {
+            "bin": 6,
+            "count": 22,
+            "mean_probability": 0.6533798168680056,
+            "observed_rate": 0.7727272727272727
+          },
+          {
+            "bin": 7,
+            "count": 20,
+            "mean_probability": 0.7396575532210747,
+            "observed_rate": 0.95
+          },
+          {
+            "bin": 8,
+            "count": 8,
+            "mean_probability": 0.8373916786998241,
+            "observed_rate": 1.0
+          },
+          {
+            "bin": 9,
+            "count": 2,
+            "mean_probability": 0.9128814979857753,
+            "observed_rate": 0.5
+          }
+        ]
+      },
+      "baseline": {
+        "n": 200,
+        "accuracy": 0.755,
+        "coverage": 1.0,
+        "brier": 0.19768912532979216,
+        "ece": 0.1314030909206661,
+        "high_confidence_error_rate": 0.21138211382113822,
+        "high_confidence_n": 123,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 21,
+            "mean_probability": 0.057166031481960464,
+            "observed_rate": 0.047619047619047616
+          },
+          {
+            "bin": 1,
+            "count": 17,
+            "mean_probability": 0.14250697955689934,
+            "observed_rate": 0.058823529411764705
+          },
+          {
+            "bin": 2,
+            "count": 14,
+            "mean_probability": 0.23562515345788287,
+            "observed_rate": 0.2857142857142857
+          },
+          {
+            "bin": 3,
+            "count": 13,
+            "mean_probability": 0.3442010448758999,
+            "observed_rate": 0.23076923076923078
+          },
+          {
+            "bin": 4,
+            "count": 14,
+            "mean_probability": 0.4486472719653964,
+            "observed_rate": 0.35714285714285715
+          },
+          {
+            "bin": 5,
+            "count": 8,
+            "mean_probability": 0.5422757141010821,
+            "observed_rate": 0.5
+          },
+          {
+            "bin": 6,
+            "count": 13,
+            "mean_probability": 0.6417910712110858,
+            "observed_rate": 0.6153846153846154
+          },
+          {
+            "bin": 7,
+            "count": 15,
+            "mean_probability": 0.7559604918651687,
+            "observed_rate": 0.8666666666666667
+          },
+          {
+            "bin": 8,
+            "count": 19,
+            "mean_probability": 0.8619389564707296,
+            "observed_rate": 0.631578947368421
+          },
+          {
+            "bin": 9,
+            "count": 66,
+            "mean_probability": 0.9618434423414207,
+            "observed_rate": 0.7424242424242424
+          }
+        ]
+      },
+      "injected_income_conflict_recall": 1.0,
+      "injected_income_conflict_precision": 1.0,
+      "missing_employment_recall": 1.0
+    },
+    {
+      "round": 2,
+      "source_trust": {
+        "bank_statements": 0.9893882361607308,
+        "broker_docs": 0.3588752578438823,
+        "credit_bureau": 0.9929254907738204,
+        "employer": 0.9645111226073461,
+        "kyc": 0.9955784317336378,
+        "self_declared": 0.8094747891422047
+      },
+      "trustchain": {
+        "n": 200,
+        "accuracy": 0.7021276595744681,
+        "coverage": 0.705,
+        "brier": 0.1611974213169824,
+        "ece": 0.08183156000769799,
+        "high_confidence_error_rate": 0.03571428571428571,
+        "high_confidence_n": 28,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 30,
+            "mean_probability": 0.06226228597261366,
+            "observed_rate": 0.06666666666666667
+          },
+          {
+            "bin": 1,
+            "count": 30,
+            "mean_probability": 0.14725656135182194,
+            "observed_rate": 0.13333333333333333
+          },
+          {
+            "bin": 2,
+            "count": 21,
+            "mean_probability": 0.23942718786603526,
+            "observed_rate": 0.38095238095238093
+          },
+          {
+            "bin": 3,
+            "count": 26,
+            "mean_probability": 0.3470728601021697,
+            "observed_rate": 0.38461538461538464
+          },
+          {
+            "bin": 4,
+            "count": 19,
+            "mean_probability": 0.4613877525593655,
+            "observed_rate": 0.6842105263157895
+          },
+          {
+            "bin": 5,
+            "count": 11,
+            "mean_probability": 0.5553278460421612,
+            "observed_rate": 0.7272727272727273
+          },
+          {
+            "bin": 6,
+            "count": 11,
+            "mean_probability": 0.6480475275200015,
+            "observed_rate": 0.9090909090909091
+          },
+          {
+            "bin": 7,
+            "count": 20,
+            "mean_probability": 0.7544909108352416,
+            "observed_rate": 0.75
+          },
+          {
+            "bin": 8,
+            "count": 22,
+            "mean_probability": 0.844458846810343,
+            "observed_rate": 0.9545454545454546
+          },
+          {
+            "bin": 9,
+            "count": 10,
+            "mean_probability": 0.936012186894095,
+            "observed_rate": 0.9
+          }
+        ]
+      },
+      "baseline": {
+        "n": 200,
+        "accuracy": 0.755,
+        "coverage": 1.0,
+        "brier": 0.19768912532979216,
+        "ece": 0.1314030909206661,
+        "high_confidence_error_rate": 0.21138211382113822,
+        "high_confidence_n": 123,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 21,
+            "mean_probability": 0.057166031481960464,
+            "observed_rate": 0.047619047619047616
+          },
+          {
+            "bin": 1,
+            "count": 17,
+            "mean_probability": 0.14250697955689934,
+            "observed_rate": 0.058823529411764705
+          },
+          {
+            "bin": 2,
+            "count": 14,
+            "mean_probability": 0.23562515345788287,
+            "observed_rate": 0.2857142857142857
+          },
+          {
+            "bin": 3,
+            "count": 13,
+            "mean_probability": 0.3442010448758999,
+            "observed_rate": 0.23076923076923078
+          },
+          {
+            "bin": 4,
+            "count": 14,
+            "mean_probability": 0.4486472719653964,
+            "observed_rate": 0.35714285714285715
+          },
+          {
+            "bin": 5,
+            "count": 8,
+            "mean_probability": 0.5422757141010821,
+            "observed_rate": 0.5
+          },
+          {
+            "bin": 6,
+            "count": 13,
+            "mean_probability": 0.6417910712110858,
+            "observed_rate": 0.6153846153846154
+          },
+          {
+            "bin": 7,
+            "count": 15,
+            "mean_probability": 0.7559604918651687,
+            "observed_rate": 0.8666666666666667
+          },
+          {
+            "bin": 8,
+            "count": 19,
+            "mean_probability": 0.8619389564707296,
+            "observed_rate": 0.631578947368421
+          },
+          {
+            "bin": 9,
+            "count": 66,
+            "mean_probability": 0.9618434423414207,
+            "observed_rate": 0.7424242424242424
+          }
+        ]
+      },
+      "injected_income_conflict_recall": 1.0,
+      "injected_income_conflict_precision": 1.0,
+      "missing_employment_recall": 1.0
+    },
+    {
+      "round": 3,
+      "source_trust": {
+        "bank_statements": 0.9927800515393534,
+        "broker_docs": 0.3193159787237568,
+        "credit_bureau": 0.9951867010262355,
+        "employer": 0.9754070209214554,
+        "kyc": 0.9969916881413973,
+        "self_declared": 0.8288203328323274
+      },
+      "trustchain": {
+        "n": 200,
+        "accuracy": 0.704225352112676,
+        "coverage": 0.71,
+        "brier": 0.1581322435227098,
+        "ece": 0.08450310399378118,
+        "high_confidence_error_rate": 0.038461538461538464,
+        "high_confidence_n": 26,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 27,
+            "mean_probability": 0.05791554160269942,
+            "observed_rate": 0.07407407407407407
+          },
+          {
+            "bin": 1,
+            "count": 30,
+            "mean_probability": 0.14144814514577117,
+            "observed_rate": 0.1
+          },
+          {
+            "bin": 2,
+            "count": 23,
+            "mean_probability": 0.24136070908290594,
+            "observed_rate": 0.391304347826087
+          },
+          {
+            "bin": 3,
+            "count": 22,
+            "mean_probability": 0.35215209547331866,
+            "observed_rate": 0.4090909090909091
+          },
+          {
+            "bin": 4,
+            "count": 17,
+            "mean_probability": 0.45197546091050683,
+            "observed_rate": 0.5294117647058824
+          },
+          {
+            "bin": 5,
+            "count": 15,
+            "mean_probability": 0.545023390499249,
+            "observed_rate": 0.7333333333333333
+          },
+          {
+            "bin": 6,
+            "count": 11,
+            "mean_probability": 0.6492196988376259,
+            "observed_rate": 0.9090909090909091
+          },
+          {
+            "bin": 7,
+            "count": 16,
+            "mean_probability": 0.7571232030732827,
+            "observed_rate": 0.75
+          },
+          {
+            "bin": 8,
+            "count": 27,
+            "mean_probability": 0.8473936122173215,
+            "observed_rate": 0.9259259259259259
+          },
+          {
+            "bin": 9,
+            "count": 12,
+            "mean_probability": 0.9404620948210186,
+            "observed_rate": 0.8333333333333334
+          }
+        ]
+      },
+      "baseline": {
+        "n": 200,
+        "accuracy": 0.755,
+        "coverage": 1.0,
+        "brier": 0.19768912532979216,
+        "ece": 0.1314030909206661,
+        "high_confidence_error_rate": 0.21138211382113822,
+        "high_confidence_n": 123,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 21,
+            "mean_probability": 0.057166031481960464,
+            "observed_rate": 0.047619047619047616
+          },
+          {
+            "bin": 1,
+            "count": 17,
+            "mean_probability": 0.14250697955689934,
+            "observed_rate": 0.058823529411764705
+          },
+          {
+            "bin": 2,
+            "count": 14,
+            "mean_probability": 0.23562515345788287,
+            "observed_rate": 0.2857142857142857
+          },
+          {
+            "bin": 3,
+            "count": 13,
+            "mean_probability": 0.3442010448758999,
+            "observed_rate": 0.23076923076923078
+          },
+          {
+            "bin": 4,
+            "count": 14,
+            "mean_probability": 0.4486472719653964,
+            "observed_rate": 0.35714285714285715
+          },
+          {
+            "bin": 5,
+            "count": 8,
+            "mean_probability": 0.5422757141010821,
+            "observed_rate": 0.5
+          },
+          {
+            "bin": 6,
+            "count": 13,
+            "mean_probability": 0.6417910712110858,
+            "observed_rate": 0.6153846153846154
+          },
+          {
+            "bin": 7,
+            "count": 15,
+            "mean_probability": 0.7559604918651687,
+            "observed_rate": 0.8666666666666667
+          },
+          {
+            "bin": 8,
+            "count": 19,
+            "mean_probability": 0.8619389564707296,
+            "observed_rate": 0.631578947368421
+          },
+          {
+            "bin": 9,
+            "count": 66,
+            "mean_probability": 0.9618434423414207,
+            "observed_rate": 0.7424242424242424
+          }
+        ]
+      },
+      "injected_income_conflict_recall": 1.0,
+      "injected_income_conflict_precision": 1.0,
+      "missing_employment_recall": 1.0
+    },
+    {
+      "round": 4,
+      "source_trust": {
+        "bank_statements": 0.9945557111361453,
+        "broker_docs": 0.3554277949355462,
+        "credit_bureau": 0.9963704740907635,
+        "employer": 0.9807861361304085,
+        "kyc": 0.9977315463067271,
+        "self_declared": 0.8168135584093789
+      },
+      "trustchain": {
+        "n": 200,
+        "accuracy": 0.7094594594594594,
+        "coverage": 0.74,
+        "brier": 0.1544985675585605,
+        "ece": 0.07514956544065095,
+        "high_confidence_error_rate": 0.02702702702702703,
+        "high_confidence_n": 37,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 40,
+            "mean_probability": 0.053781178075848,
+            "observed_rate": 0.05
+          },
+          {
+            "bin": 1,
+            "count": 23,
+            "mean_probability": 0.15253073049981553,
+            "observed_rate": 0.21739130434782608
+          },
+          {
+            "bin": 2,
+            "count": 17,
+            "mean_probability": 0.24414926926999037,
+            "observed_rate": 0.4117647058823529
+          },
+          {
+            "bin": 3,
+            "count": 18,
+            "mean_probability": 0.35595460708563176,
+            "observed_rate": 0.3888888888888889
+          },
+          {
+            "bin": 4,
+            "count": 13,
+            "mean_probability": 0.44698932478397924,
+            "observed_rate": 0.38461538461538464
+          },
+          {
+            "bin": 5,
+            "count": 16,
+            "mean_probability": 0.5548721170037012,
+            "observed_rate": 0.6875
+          },
+          {
+            "bin": 6,
+            "count": 10,
+            "mean_probability": 0.6595060694262381,
+            "observed_rate": 0.8
+          },
+          {
+            "bin": 7,
+            "count": 10,
+            "mean_probability": 0.7523173622509393,
+            "observed_rate": 1.0
+          },
+          {
+            "bin": 8,
+            "count": 22,
+            "mean_probability": 0.8575055058287305,
+            "observed_rate": 0.7272727272727273
+          },
+          {
+            "bin": 9,
+            "count": 31,
+            "mean_probability": 0.9440257777461427,
+            "observed_rate": 0.9354838709677419
+          }
+        ]
+      },
+      "baseline": {
+        "n": 200,
+        "accuracy": 0.755,
+        "coverage": 1.0,
+        "brier": 0.19768912532979216,
+        "ece": 0.1314030909206661,
+        "high_confidence_error_rate": 0.21138211382113822,
+        "high_confidence_n": 123,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 21,
+            "mean_probability": 0.057166031481960464,
+            "observed_rate": 0.047619047619047616
+          },
+          {
+            "bin": 1,
+            "count": 17,
+            "mean_probability": 0.14250697955689934,
+            "observed_rate": 0.058823529411764705
+          },
+          {
+            "bin": 2,
+            "count": 14,
+            "mean_probability": 0.23562515345788287,
+            "observed_rate": 0.2857142857142857
+          },
+          {
+            "bin": 3,
+            "count": 13,
+            "mean_probability": 0.3442010448758999,
+            "observed_rate": 0.23076923076923078
+          },
+          {
+            "bin": 4,
+            "count": 14,
+            "mean_probability": 0.4486472719653964,
+            "observed_rate": 0.35714285714285715
+          },
+          {
+            "bin": 5,
+            "count": 8,
+            "mean_probability": 0.5422757141010821,
+            "observed_rate": 0.5
+          },
+          {
+            "bin": 6,
+            "count": 13,
+            "mean_probability": 0.6417910712110858,
+            "observed_rate": 0.6153846153846154
+          },
+          {
+            "bin": 7,
+            "count": 15,
+            "mean_probability": 0.7559604918651687,
+            "observed_rate": 0.8666666666666667
+          },
+          {
+            "bin": 8,
+            "count": 19,
+            "mean_probability": 0.8619389564707296,
+            "observed_rate": 0.631578947368421
+          },
+          {
+            "bin": 9,
+            "count": 66,
+            "mean_probability": 0.9618434423414207,
+            "observed_rate": 0.7424242424242424
+          }
+        ]
+      },
+      "injected_income_conflict_recall": 1.0,
+      "injected_income_conflict_precision": 1.0,
+      "missing_employment_recall": 1.0
+    },
+    {
+      "round": 5,
+      "source_trust": {
+        "bank_statements": 0.9956479013298749,
+        "broker_docs": 0.3343113599560484,
+        "credit_bureau": 0.9970986008865833,
+        "employer": 0.9845603019278492,
+        "kyc": 0.9981866255541146,
+        "self_declared": 0.8234711599761694
+      },
+      "trustchain": {
+        "n": 200,
+        "accuracy": 0.7103448275862069,
+        "coverage": 0.725,
+        "brier": 0.15383563552187332,
+        "ece": 0.06744699120918568,
+        "high_confidence_error_rate": 0.030303030303030304,
+        "high_confidence_n": 33,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 31,
+            "mean_probability": 0.05255227193017141,
+            "observed_rate": 0.06451612903225806
+          },
+          {
+            "bin": 1,
+            "count": 26,
+            "mean_probability": 0.1401330871770254,
+            "observed_rate": 0.11538461538461539
+          },
+          {
+            "bin": 2,
+            "count": 20,
+            "mean_probability": 0.23952075548542312,
+            "observed_rate": 0.4
+          },
+          {
+            "bin": 3,
+            "count": 20,
+            "mean_probability": 0.3599767085255827,
+            "observed_rate": 0.4
+          },
+          {
+            "bin": 4,
+            "count": 14,
+            "mean_probability": 0.4531500834034016,
+            "observed_rate": 0.35714285714285715
+          },
+          {
+            "bin": 5,
+            "count": 16,
+            "mean_probability": 0.5578486742452348,
+            "observed_rate": 0.6875
+          },
+          {
+            "bin": 6,
+            "count": 10,
+            "mean_probability": 0.6558458623520221,
+            "observed_rate": 0.8
+          },
+          {
+            "bin": 7,
+            "count": 11,
+            "mean_probability": 0.7483972893980755,
+            "observed_rate": 0.9090909090909091
+          },
+          {
+            "bin": 8,
+            "count": 25,
+            "mean_probability": 0.8563171244778797,
+            "observed_rate": 0.8
+          },
+          {
+            "bin": 9,
+            "count": 27,
+            "mean_probability": 0.9418291111303,
+            "observed_rate": 0.9259259259259259
+          }
+        ]
+      },
+      "baseline": {
+        "n": 200,
+        "accuracy": 0.755,
+        "coverage": 1.0,
+        "brier": 0.19768912532979216,
+        "ece": 0.1314030909206661,
+        "high_confidence_error_rate": 0.21138211382113822,
+        "high_confidence_n": 123,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 21,
+            "mean_probability": 0.057166031481960464,
+            "observed_rate": 0.047619047619047616
+          },
+          {
+            "bin": 1,
+            "count": 17,
+            "mean_probability": 0.14250697955689934,
+            "observed_rate": 0.058823529411764705
+          },
+          {
+            "bin": 2,
+            "count": 14,
+            "mean_probability": 0.23562515345788287,
+            "observed_rate": 0.2857142857142857
+          },
+          {
+            "bin": 3,
+            "count": 13,
+            "mean_probability": 0.3442010448758999,
+            "observed_rate": 0.23076923076923078
+          },
+          {
+            "bin": 4,
+            "count": 14,
+            "mean_probability": 0.4486472719653964,
+            "observed_rate": 0.35714285714285715
+          },
+          {
+            "bin": 5,
+            "count": 8,
+            "mean_probability": 0.5422757141010821,
+            "observed_rate": 0.5
+          },
+          {
+            "bin": 6,
+            "count": 13,
+            "mean_probability": 0.6417910712110858,
+            "observed_rate": 0.6153846153846154
+          },
+          {
+            "bin": 7,
+            "count": 15,
+            "mean_probability": 0.7559604918651687,
+            "observed_rate": 0.8666666666666667
+          },
+          {
+            "bin": 8,
+            "count": 19,
+            "mean_probability": 0.8619389564707296,
+            "observed_rate": 0.631578947368421
+          },
+          {
+            "bin": 9,
+            "count": 66,
+            "mean_probability": 0.9618434423414207,
+            "observed_rate": 0.7424242424242424
+          }
+        ]
+      },
+      "injected_income_conflict_recall": 1.0,
+      "injected_income_conflict_precision": 1.0,
+      "missing_employment_recall": 1.0
+    },
+    {
+      "round": 6,
+      "source_trust": {
+        "bank_statements": 0.9963874191061814,
+        "broker_docs": 0.3269011108129614,
+        "credit_bureau": 0.9975916127374542,
+        "employer": 0.9868029619163844,
+        "kyc": 0.9984947579609089,
+        "self_declared": 0.8262797753008296
+      },
+      "trustchain": {
+        "n": 200,
+        "accuracy": 0.697841726618705,
+        "coverage": 0.695,
+        "brier": 0.1544434960394851,
+        "ece": 0.052803719578893,
+        "high_confidence_error_rate": 0.03333333333333333,
+        "high_confidence_n": 30,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 30,
+            "mean_probability": 0.056489752733635504,
+            "observed_rate": 0.06666666666666667
+          },
+          {
+            "bin": 1,
+            "count": 25,
+            "mean_probability": 0.14014681773419585,
+            "observed_rate": 0.12
+          },
+          {
+            "bin": 2,
+            "count": 22,
+            "mean_probability": 0.23923871122097362,
+            "observed_rate": 0.36363636363636365
+          },
+          {
+            "bin": 3,
+            "count": 21,
+            "mean_probability": 0.3592945317046481,
+            "observed_rate": 0.38095238095238093
+          },
+          {
+            "bin": 4,
+            "count": 13,
+            "mean_probability": 0.4487917111281072,
+            "observed_rate": 0.38461538461538464
+          },
+          {
+            "bin": 5,
+            "count": 17,
+            "mean_probability": 0.5477490585942807,
+            "observed_rate": 0.7058823529411765
+          },
+          {
+            "bin": 6,
+            "count": 11,
+            "mean_probability": 0.6509260671376723,
+            "observed_rate": 0.8181818181818182
+          },
+          {
+            "bin": 7,
+            "count": 12,
+            "mean_probability": 0.7521364278366797,
+            "observed_rate": 0.75
+          },
+          {
+            "bin": 8,
+            "count": 25,
+            "mean_probability": 0.8515170764702824,
+            "observed_rate": 0.88
+          },
+          {
+            "bin": 9,
+            "count": 24,
+            "mean_probability": 0.9358383806150198,
+            "observed_rate": 0.9166666666666666
+          }
+        ]
+      },
+      "baseline": {
+        "n": 200,
+        "accuracy": 0.755,
+        "coverage": 1.0,
+        "brier": 0.19768912532979216,
+        "ece": 0.1314030909206661,
+        "high_confidence_error_rate": 0.21138211382113822,
+        "high_confidence_n": 123,
+        "bins": [
+          {
+            "bin": 0,
+            "count": 21,
+            "mean_probability": 0.057166031481960464,
+            "observed_rate": 0.047619047619047616
+          },
+          {
+            "bin": 1,
+            "count": 17,
+            "mean_probability": 0.14250697955689934,
+            "observed_rate": 0.058823529411764705
+          },
+          {
+            "bin": 2,
+            "count": 14,
+            "mean_probability": 0.23562515345788287,
+            "observed_rate": 0.2857142857142857
+          },
+          {
+            "bin": 3,
+            "count": 13,
+            "mean_probability": 0.3442010448758999,
+            "observed_rate": 0.23076923076923078
+          },
+          {
+            "bin": 4,
+            "count": 14,
+            "mean_probability": 0.4486472719653964,
+            "observed_rate": 0.35714285714285715
+          },
+          {
+            "bin": 5,
+            "count": 8,
+            "mean_probability": 0.5422757141010821,
+            "observed_rate": 0.5
+          },
+          {
+            "bin": 6,
+            "count": 13,
+            "mean_probability": 0.6417910712110858,
+            "observed_rate": 0.6153846153846154
+          },
+          {
+            "bin": 7,
+            "count": 15,
+            "mean_probability": 0.7559604918651687,
+            "observed_rate": 0.8666666666666667
+          },
+          {
+            "bin": 8,
+            "count": 19,
+            "mean_probability": 0.8619389564707296,
+            "observed_rate": 0.631578947368421
+          },
+          {
+            "bin": 9,
+            "count": 66,
+            "mean_probability": 0.9618434423414207,
+            "observed_rate": 0.7424242424242424
+          }
+        ]
+      },
+      "injected_income_conflict_recall": 1.0,
+      "injected_income_conflict_precision": 1.0,
+      "missing_employment_recall": 1.0
+    }
+  ],
+  "processed": [
+    {
+      "round": 1,
+      "processed": 100
+    },
+    {
+      "round": 2,
+      "processed": 100
+    },
+    {
+      "round": 3,
+      "processed": 100
+    },
+    {
+      "round": 4,
+      "processed": 100
+    },
+    {
+      "round": 5,
+      "processed": 100
+    },
+    {
+      "round": 6,
+      "processed": 100
+    }
+  ],
+  "holdout_size": 200,
+  "holdout_seed": 1000042,
+  "integrity": {
+    "valid": true,
+    "length": 600,
+    "head": "19335f36e9896c19f2eb0e655ecb5885b1cf986a45e80a46429d4231b948a4fa"
+  },
+  "latency_ms": {
+    "median": 0.3707735000091361,
+    "p95": 0.6064639999863175
+  },
+  "trace_completeness": 1.0
+}

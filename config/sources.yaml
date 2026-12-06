@@ -1,0 +1,6 @@
+credit_bureau: {prior: 0.92, verifiability: 1.0, stale_days: 90}
+bank_statements: {prior: 0.88, verifiability: 1.0, stale_days: 90}
+self_declared: {prior: 0.55, verifiability: 0.8, stale_days: 90}
+employer: {prior: 0.80, verifiability: 0.95, stale_days: 180}
+broker_docs: {prior: 0.60, verifiability: 0.9, stale_days: 90}
+kyc: {prior: 0.95, verifiability: 1.0, stale_days: 180}

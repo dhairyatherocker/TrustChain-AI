@@ -1,0 +1,724 @@
+{
+  "decision_id": "64d38b2950c0430c93059105c2b07335",
+  "application_id": "602bdab8c8b54ae686ca27ced581afca",
+  "created_at": "2026-12-06T10:44:52.530632+00:00",
+  "verdict": "REFER_TO_HUMAN",
+  "p_raw": 0.9945110209031004,
+  "p_good": 0.9945110209031004,
+  "confidence": 0.5943774937374832,
+  "evidence_used": [
+    {
+      "id": "e1:credit_score",
+      "evidence_id": "e1",
+      "source_id": "credit_bureau",
+      "field": "credit_score",
+      "value": 795.0,
+      "age_days": 2,
+      "observed_at": "2026-12-04T10:44:52.530219+00:00",
+      "extraction_confidence": 1,
+      "doc_hash": "fb034498a0fa236a3f99b09abadb5c92279db8bda9732f7642d4d84d3902f444",
+      "reliability": 0.9200000000000002,
+      "resolution_score": 0.9132103630341706,
+      "stale": false,
+      "status": "SELECTED",
+      "contribution_weight": 2.6708753351947445
+    },
+    {
+      "id": "e2:kyc_id_valid",
+      "evidence_id": "e2",
+      "source_id": "kyc",
+      "field": "kyc_id_valid",
+      "value": true,
+      "age_days": 2,
+      "observed_at": "2026-12-04T10:44:52.530219+00:00",
+      "extraction_confidence": 1,
+      "doc_hash": "49f72d041c3379a1d033f665183b0b6d58f5ebbc8544f7e42a6e07235c27f5d4",
+      "reliability": 0.95,
+      "resolution_score": 0.9464879892197918,
+      "stale": false,
+      "status": "SELECTED",
+      "contribution_weight": 0
+    },
+    {
+      "id": "e3:income",
+      "evidence_id": "e3",
+      "source_id": "bank_statements",
+      "field": "income",
+      "value": 7200.0,
+      "age_days": 2,
+      "observed_at": "2026-12-04T10:44:52.530219+00:00",
+      "extraction_confidence": 1,
+      "doc_hash": "4da0dc4aff2b1436461644ae78a266b8d9bdef1dacaa280fd2f89a624fbe28f1",
+      "reliability": 0.8800000000000001,
+      "resolution_score": 0.8735055646413805,
+      "stale": false,
+      "status": "SELECTED",
+      "contribution_weight": 1.3874731349794356
+    },
+    {
+      "id": "e3:monthly_debt",
+      "evidence_id": "e3",
+      "source_id": "bank_statements",
+      "field": "monthly_debt",
+      "value": 850.0,
+      "age_days": 2,
+      "observed_at": "2026-12-04T10:44:52.530219+00:00",
+      "extraction_confidence": 1,
+      "doc_hash": "4da0dc4aff2b1436461644ae78a266b8d9bdef1dacaa280fd2f89a624fbe28f1",
+      "reliability": 0.8800000000000001,
+      "resolution_score": 0.8735055646413805,
+      "stale": false,
+      "status": "SELECTED",
+      "contribution_weight": 0.540061399413144
+    },
+    {
+      "id": "e3:overdrafts",
+      "evidence_id": "e3",
+      "source_id": "bank_statements",
+      "field": "overdrafts",
+      "value": 0.0,
+      "age_days": 2,
+      "observed_at": "2026-12-04T10:44:52.530219+00:00",
+      "extraction_confidence": 1,
+      "doc_hash": "4da0dc4aff2b1436461644ae78a266b8d9bdef1dacaa280fd2f89a624fbe28f1",
+      "reliability": 0.8800000000000001,
+      "resolution_score": 0.8735055646413805,
+      "stale": false,
+      "status": "SELECTED",
+      "contribution_weight": 0.7506705107627989
+    },
+    {
+      "id": "e4:employment_status",
+      "evidence_id": "e4",
+      "source_id": "self_declared",
+      "field": "employment_status",
+      "value": "employed",
+      "age_days": 2,
+      "observed_at": "2026-12-04T10:44:52.530219+00:00",
+      "extraction_confidence": 1,
+      "doc_hash": "bcb9c398e067642fd23e67dc281e3e33aeace2f179e8a337f7d8bdfca6ea552f",
+      "reliability": 0.55,
+      "resolution_score": 0.43675278232069026,
+      "stale": false,
+      "status": "SELECTED",
+      "contribution_weight": 0
+    },
+    {
+      "id": "e4:income",
+      "evidence_id": "e4",
+      "source_id": "self_declared",
+      "field": "income",
+      "value": 13680.0,
+      "age_days": 2,
+      "observed_at": "2026-12-04T10:44:52.530219+00:00",
+      "extraction_confidence": 1,
+      "doc_hash": "bcb9c398e067642fd23e67dc281e3e33aeace2f179e8a337f7d8bdfca6ea552f",
+      "reliability": 0.55,
+      "resolution_score": 0.43675278232069026,
+      "stale": false,
+      "status": "CONTESTED",
+      "contribution_weight": 0
+    }
+  ],
+  "provenance": [
+    {
+      "age_days": 2,
+      "extraction_confidence": 1,
+      "payload": {
+        "credit_score": 795.0
+      },
+      "source_id": "credit_bureau",
+      "id": "e1",
+      "doc_hash": "fb034498a0fa236a3f99b09abadb5c92279db8bda9732f7642d4d84d3902f444",
+      "received_at": "2026-12-06T10:44:52.530219+00:00"
+    },
+    {
+      "age_days": 2,
+      "extraction_confidence": 1,
+      "payload": {
+        "kyc_id_valid": true
+      },
+      "source_id": "kyc",
+      "id": "e2",
+      "doc_hash": "49f72d041c3379a1d033f665183b0b6d58f5ebbc8544f7e42a6e07235c27f5d4",
+      "received_at": "2026-12-06T10:44:52.530219+00:00"
+    },
+    {
+      "age_days": 2,
+      "extraction_confidence": 1,
+      "payload": {
+        "income": 7200.0,
+        "monthly_debt": 850.0,
+        "overdrafts": 0.0
+      },
+      "source_id": "bank_statements",
+      "id": "e3",
+      "doc_hash": "4da0dc4aff2b1436461644ae78a266b8d9bdef1dacaa280fd2f89a624fbe28f1",
+      "received_at": "2026-12-06T10:44:52.530219+00:00"
+    },
+    {
+      "age_days": 2,
+      "extraction_confidence": 1,
+      "payload": {
+        "employment_status": "employed",
+        "income": 13680.0
+      },
+      "source_id": "self_declared",
+      "id": "e4",
+      "doc_hash": "bcb9c398e067642fd23e67dc281e3e33aeace2f179e8a337f7d8bdfca6ea552f",
+      "received_at": "2026-12-06T10:44:52.530219+00:00"
+    }
+  ],
+  "reasoning_path": [
+    {
+      "order": 1,
+      "kind": "MODEL",
+      "text": "credit_score: +2.671 log-odds contribution",
+      "claim_ids": [
+        "e1:credit_score"
+      ],
+      "contribution": 2.6708753351947445
+    },
+    {
+      "order": 2,
+      "kind": "MODEL",
+      "text": "debt_to_income: +1.080 log-odds contribution",
+      "claim_ids": [
+        "e3:income",
+        "e3:monthly_debt"
+      ],
+      "contribution": 1.080122798826288
+    },
+    {
+      "order": 3,
+      "kind": "MODEL",
+      "text": "overdrafts: +0.751 log-odds contribution",
+      "claim_ids": [
+        "e3:overdrafts"
+      ],
+      "contribution": 0.7506705107627989
+    },
+    {
+      "order": 4,
+      "kind": "MODEL",
+      "text": "loan_amount_to_income: +0.496 log-odds contribution",
+      "claim_ids": [
+        "e3:income"
+      ],
+      "contribution": 0.4957298196484585
+    },
+    {
+      "order": 5,
+      "kind": "MODEL",
+      "text": "tenure_months: -0.383 log-odds contribution (includes imputed input)",
+      "claim_ids": [],
+      "contribution": -0.3834613255222292
+    },
+    {
+      "order": 6,
+      "kind": "MODEL",
+      "text": "income: +0.352 log-odds contribution",
+      "claim_ids": [
+        "e3:income"
+      ],
+      "contribution": 0.351681915917833
+    },
+    {
+      "order": 7,
+      "kind": "CONFLICT",
+      "text": "VALUE_MISMATCH: Highest reliability \u00d7 recency \u00d7 verifiability \u00d7 extraction confidence wins.",
+      "claim_ids": [
+        "e3:income",
+        "e4:income"
+      ]
+    },
+    {
+      "order": 8,
+      "kind": "CONFLICT",
+      "text": "SOURCE_DISAGREE: Sources have materially different reliability.",
+      "claim_ids": [
+        "e3:income",
+        "e4:income"
+      ]
+    },
+    {
+      "order": 9,
+      "kind": "POLICY",
+      "text": "P-01 PASS: Minimum demo bureau score",
+      "claim_ids": [
+        "e1:credit_score"
+      ]
+    },
+    {
+      "order": 10,
+      "kind": "POLICY",
+      "text": "P-02 PASS: Demo affordability limit",
+      "claim_ids": [
+        "e3:income",
+        "e3:monthly_debt"
+      ]
+    },
+    {
+      "order": 11,
+      "kind": "POLICY",
+      "text": "P-03 PASS: Demo identity check",
+      "claim_ids": [
+        "e2:kyc_id_valid"
+      ]
+    },
+    {
+      "order": 12,
+      "kind": "POLICY",
+      "text": "P-04 PASS: Conservative exposure",
+      "claim_ids": [
+        "e3:income"
+      ]
+    },
+    {
+      "order": 13,
+      "kind": "DECISION",
+      "text": "REFER_TO_HUMAN: calibrated p=0.995, evidence-adjusted confidence=0.594, referral threshold=0.60",
+      "claim_ids": []
+    }
+  ],
+  "conflicts": [
+    {
+      "id": "k1",
+      "type": "VALUE_MISMATCH",
+      "claim_ids": [
+        "e3:income",
+        "e4:income"
+      ],
+      "severity": 0.9473684210526315,
+      "resolution": {
+        "kept_claim_id": "e3:income",
+        "reason": "Highest reliability \u00d7 recency \u00d7 verifiability \u00d7 extraction confidence wins.",
+        "scores": {
+          "e3:income": 0.8735055646413805,
+          "e4:income": 0.43675278232069026
+        }
+      }
+    },
+    {
+      "id": "k2",
+      "type": "SOURCE_DISAGREE",
+      "claim_ids": [
+        "e3:income",
+        "e4:income"
+      ],
+      "severity": 0.16500000000000004,
+      "resolution": {
+        "kept_claim_id": "e3:income",
+        "reason": "Sources have materially different reliability.",
+        "scores": {
+          "e3:income": 0.8735055646413805,
+          "e4:income": 0.43675278232069026
+        }
+      }
+    }
+  ],
+  "missing": [
+    {
+      "slot": "employment_verification",
+      "weight": 0.1,
+      "impact_note": "Required fresh, adequately extracted evidence unavailable"
+    }
+  ],
+  "policy": {
+    "rules": [
+      {
+        "id": "P-01",
+        "field": "credit_score",
+        "op": ">=",
+        "value": 600,
+        "severity": "HARD",
+        "rationale": "Minimum demo bureau score",
+        "actual": 795.0,
+        "status": "PASS",
+        "claim_ids": [
+          "e1:credit_score"
+        ]
+      },
+      {
+        "id": "P-02",
+        "field": "debt_to_income",
+        "op": "<=",
+        "value": 0.4,
+        "severity": "HARD",
+        "rationale": "Demo affordability limit",
+        "actual": 0.11805555555555555,
+        "status": "PASS",
+        "claim_ids": [
+          "e3:income",
+          "e3:monthly_debt"
+        ]
+      },
+      {
+        "id": "P-03",
+        "field": "kyc_id_valid",
+        "op": "==",
+        "value": true,
+        "severity": "HARD",
+        "rationale": "Demo identity check",
+        "actual": true,
+        "status": "PASS",
+        "claim_ids": [
+          "e2:kyc_id_valid"
+        ]
+      },
+      {
+        "id": "P-04",
+        "field": "loan_amount_to_income",
+        "op": "<=",
+        "value": 4.0,
+        "severity": "SOFT",
+        "rationale": "Conservative exposure",
+        "actual": 1.1111111111111112,
+        "status": "PASS",
+        "claim_ids": [
+          "e3:income"
+        ]
+      }
+    ],
+    "hard_fail": false,
+    "hard_unknown": false,
+    "rules_passed": [
+      "P-01",
+      "P-02",
+      "P-03",
+      "P-04"
+    ],
+    "rules_failed": []
+  },
+  "uncertainty": {
+    "model_certainty": 0.9945110209031004,
+    "evidence_reliability": 0.8933307605957629,
+    "conflict_penalty": 0.2566421052631579,
+    "missing_penalty": 0.1,
+    "final": 0.5943774937374832
+  },
+  "model_version": "logreg-synthetic-v1",
+  "versions": {
+    "registry": 0,
+    "calibrator": 0,
+    "model": "logreg-synthetic-v1"
+  },
+  "registry_snapshot": {
+    "bank_statements": 0.8800000000000001,
+    "broker_docs": 0.6,
+    "credit_bureau": 0.9200000000000002,
+    "employer": 0.8,
+    "kyc": 0.95,
+    "self_declared": 0.55
+  },
+  "calibrator_snapshot": [
+    1.0,
+    0.0
+  ],
+  "threshold": 0.6,
+  "feature_contributions": {
+    "credit_score": 2.6708753351947445,
+    "income": 0.351681915917833,
+    "debt_to_income": 1.080122798826288,
+    "tenure_months": -0.3834613255222292,
+    "overdrafts": 0.7506705107627989,
+    "loan_amount_to_income": 0.4957298196484585
+  },
+  "intercept": 0.2338898438775838,
+  "loan_amount": 8000.0,
+  "graph": {
+    "nodes": [
+      {
+        "id": "application",
+        "label": "Application",
+        "kind": "application"
+      },
+      {
+        "id": "64d38b2950c0430c93059105c2b07335",
+        "label": "Decision",
+        "kind": "decision"
+      },
+      {
+        "id": "source:credit_bureau",
+        "label": "credit_bureau",
+        "kind": "source"
+      },
+      {
+        "id": "e1",
+        "label": "e1",
+        "kind": "evidence",
+        "doc_hash": "fb034498a0fa236a3f99b09abadb5c92279db8bda9732f7642d4d84d3902f444"
+      },
+      {
+        "id": "source:kyc",
+        "label": "kyc",
+        "kind": "source"
+      },
+      {
+        "id": "e2",
+        "label": "e2",
+        "kind": "evidence",
+        "doc_hash": "49f72d041c3379a1d033f665183b0b6d58f5ebbc8544f7e42a6e07235c27f5d4"
+      },
+      {
+        "id": "source:bank_statements",
+        "label": "bank_statements",
+        "kind": "source"
+      },
+      {
+        "id": "e3",
+        "label": "e3",
+        "kind": "evidence",
+        "doc_hash": "4da0dc4aff2b1436461644ae78a266b8d9bdef1dacaa280fd2f89a624fbe28f1"
+      },
+      {
+        "id": "source:self_declared",
+        "label": "self_declared",
+        "kind": "source"
+      },
+      {
+        "id": "e4",
+        "label": "e4",
+        "kind": "evidence",
+        "doc_hash": "bcb9c398e067642fd23e67dc281e3e33aeace2f179e8a337f7d8bdfca6ea552f"
+      },
+      {
+        "id": "e1:credit_score",
+        "label": "credit_score: 795.0",
+        "kind": "claim",
+        "status": "SELECTED"
+      },
+      {
+        "id": "e2:kyc_id_valid",
+        "label": "kyc_id_valid: True",
+        "kind": "claim",
+        "status": "SELECTED"
+      },
+      {
+        "id": "e3:income",
+        "label": "income: 7200.0",
+        "kind": "claim",
+        "status": "SELECTED"
+      },
+      {
+        "id": "e3:monthly_debt",
+        "label": "monthly_debt: 850.0",
+        "kind": "claim",
+        "status": "SELECTED"
+      },
+      {
+        "id": "e3:overdrafts",
+        "label": "overdrafts: 0.0",
+        "kind": "claim",
+        "status": "SELECTED"
+      },
+      {
+        "id": "e4:employment_status",
+        "label": "employment_status: employed",
+        "kind": "claim",
+        "status": "SELECTED"
+      },
+      {
+        "id": "e4:income",
+        "label": "income: 13680.0",
+        "kind": "claim",
+        "status": "CONTESTED"
+      },
+      {
+        "id": "employment_verification",
+        "label": "employment_verification",
+        "kind": "missing"
+      },
+      {
+        "id": "P-01",
+        "label": "P-01 PASS",
+        "kind": "policy"
+      },
+      {
+        "id": "P-02",
+        "label": "P-02 PASS",
+        "kind": "policy"
+      },
+      {
+        "id": "P-03",
+        "label": "P-03 PASS",
+        "kind": "policy"
+      },
+      {
+        "id": "P-04",
+        "label": "P-04 PASS",
+        "kind": "policy"
+      }
+    ],
+    "edges": [
+      {
+        "source": "application",
+        "target": "e1",
+        "kind": "HAS_EVIDENCE"
+      },
+      {
+        "source": "application",
+        "target": "e2",
+        "kind": "HAS_EVIDENCE"
+      },
+      {
+        "source": "application",
+        "target": "e3",
+        "kind": "HAS_EVIDENCE"
+      },
+      {
+        "source": "application",
+        "target": "e4",
+        "kind": "HAS_EVIDENCE"
+      },
+      {
+        "source": "e1",
+        "target": "source:credit_bureau",
+        "kind": "PROVIDED_BY"
+      },
+      {
+        "source": "e1",
+        "target": "e1:credit_score",
+        "kind": "ASSERTS"
+      },
+      {
+        "source": "e2",
+        "target": "source:kyc",
+        "kind": "PROVIDED_BY"
+      },
+      {
+        "source": "e2",
+        "target": "e2:kyc_id_valid",
+        "kind": "ASSERTS"
+      },
+      {
+        "source": "e3",
+        "target": "source:bank_statements",
+        "kind": "PROVIDED_BY"
+      },
+      {
+        "source": "e3",
+        "target": "e3:income",
+        "kind": "ASSERTS"
+      },
+      {
+        "source": "e3",
+        "target": "e3:monthly_debt",
+        "kind": "ASSERTS"
+      },
+      {
+        "source": "e3",
+        "target": "e3:overdrafts",
+        "kind": "ASSERTS"
+      },
+      {
+        "source": "e4",
+        "target": "source:self_declared",
+        "kind": "PROVIDED_BY"
+      },
+      {
+        "source": "e4",
+        "target": "e4:employment_status",
+        "kind": "ASSERTS"
+      },
+      {
+        "source": "e4",
+        "target": "e4:income",
+        "kind": "ASSERTS"
+      },
+      {
+        "source": "e1:credit_score",
+        "target": "64d38b2950c0430c93059105c2b07335",
+        "kind": "INFLUENCES"
+      },
+      {
+        "source": "e1:credit_score",
+        "target": "P-01",
+        "kind": "EVALUATED_BY"
+      },
+      {
+        "source": "e2:kyc_id_valid",
+        "target": "64d38b2950c0430c93059105c2b07335",
+        "kind": "INFLUENCES"
+      },
+      {
+        "source": "e2:kyc_id_valid",
+        "target": "P-03",
+        "kind": "EVALUATED_BY"
+      },
+      {
+        "source": "e3:income",
+        "target": "64d38b2950c0430c93059105c2b07335",
+        "kind": "INFLUENCES"
+      },
+      {
+        "source": "e3:income",
+        "target": "e4:income",
+        "kind": "CONTRADICTS"
+      },
+      {
+        "source": "e3:income",
+        "target": "e4:income",
+        "kind": "CONTRADICTS"
+      },
+      {
+        "source": "e3:income",
+        "target": "P-02",
+        "kind": "EVALUATED_BY"
+      },
+      {
+        "source": "e3:income",
+        "target": "P-04",
+        "kind": "EVALUATED_BY"
+      },
+      {
+        "source": "e3:monthly_debt",
+        "target": "64d38b2950c0430c93059105c2b07335",
+        "kind": "INFLUENCES"
+      },
+      {
+        "source": "e3:monthly_debt",
+        "target": "P-02",
+        "kind": "EVALUATED_BY"
+      },
+      {
+        "source": "e3:overdrafts",
+        "target": "64d38b2950c0430c93059105c2b07335",
+        "kind": "INFLUENCES"
+      },
+      {
+        "source": "e4:employment_status",
+        "target": "64d38b2950c0430c93059105c2b07335",
+        "kind": "INFLUENCES"
+      },
+      {
+        "source": "employment_verification",
+        "target": "application",
+        "kind": "REQUIRED_BY"
+      },
+      {
+        "source": "P-01",
+        "target": "64d38b2950c0430c93059105c2b07335",
+        "kind": "CONSTRAINS"
+      },
+      {
+        "source": "P-02",
+        "target": "64d38b2950c0430c93059105c2b07335",
+        "kind": "CONSTRAINS"
+      },
+      {
+        "source": "P-03",
+        "target": "64d38b2950c0430c93059105c2b07335",
+        "kind": "CONSTRAINS"
+      },
+      {
+        "source": "P-04",
+        "target": "64d38b2950c0430c93059105c2b07335",
+        "kind": "CONSTRAINS"
+      }
+    ]
+  },
+  "latency_ms": 0.4838279999717088,
+  "prev_hash": "9c8acfb34ca7d59be7755ca437151e6b8f9939acda89591e954b175651a4c9c2",
+  "hash": "fdc591bbf187bf6dfc688165488efa8f71b612316ecd34bc68346ad03486fea9"
+}

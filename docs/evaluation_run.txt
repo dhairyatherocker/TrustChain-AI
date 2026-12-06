@@ -1,0 +1,112 @@
+{
+  "validation_auc": 0.8919027236730309,
+  "processed": [
+    {
+      "round": 1,
+      "processed": 100
+    },
+    {
+      "round": 2,
+      "processed": 100
+    },
+    {
+      "round": 3,
+      "processed": 100
+    },
+    {
+      "round": 4,
+      "processed": 100
+    },
+    {
+      "round": 5,
+      "processed": 100
+    },
+    {
+      "round": 6,
+      "processed": 100
+    }
+  ],
+  "holdout_size": 200,
+  "holdout_seed": 1000042,
+  "integrity": {
+    "valid": true,
+    "length": 600,
+    "head": "19335f36e9896c19f2eb0e655ecb5885b1cf986a45e80a46429d4231b948a4fa"
+  },
+  "latency_ms": {
+    "median": 0.3707735000091361,
+    "p95": 0.6064639999863175
+  },
+  "trace_completeness": 1.0
+}
+Final holdout: {
+  "n": 200,
+  "accuracy": 0.697841726618705,
+  "coverage": 0.695,
+  "brier": 0.1544434960394851,
+  "ece": 0.052803719578893,
+  "high_confidence_error_rate": 0.03333333333333333,
+  "high_confidence_n": 30,
+  "bins": [
+    {
+      "bin": 0,
+      "count": 30,
+      "mean_probability": 0.056489752733635504,
+      "observed_rate": 0.06666666666666667
+    },
+    {
+      "bin": 1,
+      "count": 25,
+      "mean_probability": 0.14014681773419585,
+      "observed_rate": 0.12
+    },
+    {
+      "bin": 2,
+      "count": 22,
+      "mean_probability": 0.23923871122097362,
+      "observed_rate": 0.36363636363636365
+    },
+    {
+      "bin": 3,
+      "count": 21,
+      "mean_probability": 0.3592945317046481,
+      "observed_rate": 0.38095238095238093
+    },
+    {
+      "bin": 4,
+      "count": 13,
+      "mean_probability": 0.4487917111281072,
+      "observed_rate": 0.38461538461538464
+    },
+    {
+      "bin": 5,
+      "count": 17,
+      "mean_probability": 0.5477490585942807,
+      "observed_rate": 0.7058823529411765
+    },
+    {
+      "bin": 6,
+      "count": 11,
+      "mean_probability": 0.6509260671376723,
+      "observed_rate": 0.8181818181818182
+    },
+    {
+      "bin": 7,
+      "count": 12,
+      "mean_probability": 0.7521364278366797,
+      "observed_rate": 0.75
+    },
+    {
+      "bin": 8,
+      "count": 25,
+      "mean_probability": 0.8515170764702824,
+      "observed_rate": 0.88
+    },
+    {
+      "bin": 9,
+      "count": 24,
+      "mean_probability": 0.9358383806150198,
+      "observed_rate": 0.9166666666666666
+    }
+  ]
+}
